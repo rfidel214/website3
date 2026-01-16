@@ -1,7 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // @ts-expect-error - devIndicators: false is supported in runtime but not types
+  devIndicators: false,
 };
 
 export default nextConfig;
